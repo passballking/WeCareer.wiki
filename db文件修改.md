@@ -1,0 +1,1 @@
+为了 job detail 的地址的放便，在 jobs.json 里面每一个 job 增加一个 “jobid” 作为url 地址
